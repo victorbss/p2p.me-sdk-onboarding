@@ -1,6 +1,8 @@
 # P2P.me SDK Onboarding
 
 Complete onboarding guide for the P2P.me SDK.
+<img width="1817" height="935" alt="image" src="https://github.com/user-attachments/assets/d7845dc2-59e2-4309-b3f6-29507f100da4" />
+
 
 ## Running the Project Locally
 
