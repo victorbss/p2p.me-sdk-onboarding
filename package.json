@@ -1,0 +1,37 @@
+{
+  "name": "p2p.me-sdk-onboarding",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs",
+    "serve": "vitepress serve docs",
+    "setup:testnet": "tsx docs/scripts/setup.testnet.ts",
+    "setup:mainnet": "tsx docs/scripts/setup.mainnet.ts",
+    "query:testnet": "tsx docs/scripts/first-query.testnet.ts",
+    "query:mainnet": "tsx docs/scripts/first-query.mainnet.ts",
+    "limits:testnet": "tsx docs/scripts/check-limits.testnet.ts",
+    "limits:mainnet": "tsx docs/scripts/check-limits.mainnet.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.2",
+    "@vitest/coverage-v8": "^1.6.1",
+    "@vitest/ui": "^1.6.1",
+    "tsx": "^4.22.4",
+    "viem": "^2.52.2",
+    "vitepress": "1.0.0-alpha.28",
+    "vitest": "^1.6.1",
+    "vue": "3.2.44"
+  },
+  "pnpm": {
+    "peerDependencyRules": {
+      "ignoreMissing": [
+        "@algolia/client-search"
+      ]
+    }
+  },
+  "dependencies": {
+    "@p2pdotme/sdk": "^1.1.9",
+    "@reclaimprotocol/js-sdk": "^4.15.2"
+  }
+}
